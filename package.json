@@ -1,0 +1,9 @@
+{
+  "name": "lumina-web",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Lumina — Musik Full Audio & Lirik, Multi-Platform Downloader & Pinterest 50 Foto, Storage Manager, Game, RPG & Studio",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
